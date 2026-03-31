@@ -1,0 +1,14 @@
+C:\Users\Dell\Desktop\C#-March\W1-Day5\practiceday\bin\Debug\net10.0\practiceday.exe
+C:\Users\Dell\Desktop\C#-March\W1-Day5\practiceday\bin\Debug\net10.0\practiceday.deps.json
+C:\Users\Dell\Desktop\C#-March\W1-Day5\practiceday\bin\Debug\net10.0\practiceday.runtimeconfig.json
+C:\Users\Dell\Desktop\C#-March\W1-Day5\practiceday\bin\Debug\net10.0\practiceday.dll
+C:\Users\Dell\Desktop\C#-March\W1-Day5\practiceday\bin\Debug\net10.0\practiceday.pdb
+C:\Users\Dell\Desktop\C#-March\W1-Day5\practiceday\obj\Debug\net10.0\practiceday.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\C#-March\W1-Day5\practiceday\obj\Debug\net10.0\practiceday.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\C#-March\W1-Day5\practiceday\obj\Debug\net10.0\practiceday.AssemblyInfo.cs
+C:\Users\Dell\Desktop\C#-March\W1-Day5\practiceday\obj\Debug\net10.0\practiceday.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\C#-March\W1-Day5\practiceday\obj\Debug\net10.0\practiceday.dll
+C:\Users\Dell\Desktop\C#-March\W1-Day5\practiceday\obj\Debug\net10.0\refint\practiceday.dll
+C:\Users\Dell\Desktop\C#-March\W1-Day5\practiceday\obj\Debug\net10.0\practiceday.pdb
+C:\Users\Dell\Desktop\C#-March\W1-Day5\practiceday\obj\Debug\net10.0\practiceday.genruntimeconfig.cache
+C:\Users\Dell\Desktop\C#-March\W1-Day5\practiceday\obj\Debug\net10.0\ref\practiceday.dll
